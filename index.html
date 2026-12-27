@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sayanee Chavda — Kathak Danseuse, Kolkata</title>
-  <meta name="description" content="Sayanee Chavda is a Kathak danseuse based in Kolkata. Discover her journey, performances and Kathak classes at Sayanee Chavda Kathak Nrityangan. Call +91 8822008800.">
+  <meta name="description" content="Sayanee Chavda is a Kathak danseuse based in Kolkata. Discover her journey, the classical art of Kathak, performances and classes at Sayanee Chavda Kathak Nrityangan. Call +91 8822008800.">
   <meta name="theme-color" content="#0e0a1c">
   <meta property="og:title" content="Sayanee Chavda — Kathak Danseuse">
-  <meta property="og:description" content="Experience the timeless Indian dance of Kathak, as envisioned by renowned danseuse Sayanee Chavda.">
+  <meta property="og:description" content="Experience the classical Indian dance of Kathak, as envisioned by renowned danseuse Sayanee Chavda.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="assets/hero.jpg">
   <meta property="og:locale" content="en_IN">
@@ -15,6 +15,7 @@
   <link rel="preload" href="assets/fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/cormorant-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/yatra-devanagari.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
@@ -41,17 +42,99 @@
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
 
+  <!-- Classical ornaments (SVG sprite) -->
+  <svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <defs>
+      <symbol id="orn-lotus" viewBox="0 0 240 32">
+        <g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 16h72M164 16h72"/>
+          <path d="M120 3c9 7 9 15 0 26-9-11-9-19 0-26z" fill="currentColor" fill-opacity=".16"/>
+          <path d="M107 16c5-8 11-8 13 0-2 8-8 8-13 0zM133 16c-5-8-11-8-13 0 2 8 8 8 13 0z" fill="currentColor" fill-opacity=".1"/>
+          <path d="M102 16c-7-6-15-8-24-6 5 8 14 11 24 6zM138 16c7-6 15-8 24-6-5 8-14 11-24 6z" fill="currentColor" fill-opacity=".08"/>
+          <path d="M120 13.4c2.6 1.1 2.6 4.1 0 5.2-2.6-1.1-2.6-4.1 0-5.2z" fill="currentColor" stroke="none"/>
+          <circle cx="86" cy="16" r="2.2" fill="currentColor" stroke="none"/>
+          <circle cx="154" cy="16" r="2.2" fill="currentColor" stroke="none"/>
+        </g>
+      </symbol>
+
+      <symbol id="orn-ghungroo" viewBox="0 0 280 50">
+        <g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round">
+          <path d="M2 10h100M178 10h100"/>
+          <path d="M104 10c10 3 18 6 24 8M176 10c-10 3-18 6-24 8"/>
+          <path d="M140 3c4 3 4 6 0 9-4-3-4-6 0-9z"/>
+        </g>
+        <g fill="currentColor">
+          <circle cx="116" cy="18" r="3.4"/><circle cx="128" cy="18" r="3.6"/><circle cx="140" cy="18" r="3.8"/><circle cx="152" cy="18" r="3.6"/><circle cx="164" cy="18" r="3.4"/>
+          <circle cx="122" cy="26" r="3.2"/><circle cx="134" cy="26" r="3.4"/><circle cx="146" cy="26" r="3.4"/><circle cx="158" cy="26" r="3.2"/>
+          <circle cx="128" cy="34" r="3"/><circle cx="140" cy="34" r="3.2"/><circle cx="152" cy="34" r="3"/>
+          <circle cx="134" cy="41" r="2.8"/><circle cx="146" cy="41" r="2.8"/>
+          <circle cx="140" cy="47" r="2.5"/>
+        </g>
+      </symbol>
+
+      <symbol id="orn-chakkar" viewBox="0 0 500 500">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <circle cx="250" cy="250" r="246"/>
+          <circle cx="250" cy="250" r="238" stroke-opacity=".7"/>
+          <circle cx="250" cy="250" r="226" stroke-dasharray="2 9"/>
+          <circle cx="250" cy="250" r="186"/>
+          <circle cx="250" cy="250" r="176" stroke-dasharray="1 7" stroke-opacity=".75"/>
+          <circle cx="250" cy="250" r="70" stroke-opacity=".5"/>
+        </g>
+        <g fill="currentColor" fill-opacity=".055" stroke="currentColor" stroke-width="1">
+          <path d="M250 72C231 104 231 148 250 186 269 148 269 104 250 72Z"/>
+          <path d="M250 72C231 104 231 148 250 186 269 148 269 104 250 72Z" transform="rotate(45 250 250)"/>
+          <path d="M250 72C231 104 231 148 250 186 269 148 269 104 250 72Z" transform="rotate(90 250 250)"/>
+          <path d="M250 72C231 104 231 148 250 186 269 148 269 104 250 72Z" transform="rotate(135 250 250)"/>
+          <path d="M250 72C231 104 231 148 250 186 269 148 269 104 250 72Z" transform="rotate(180 250 250)"/>
+          <path d="M250 72C231 104 231 148 250 186 269 148 269 104 250 72Z" transform="rotate(225 250 250)"/>
+          <path d="M250 72C231 104 231 148 250 186 269 148 269 104 250 72Z" transform="rotate(270 250 250)"/>
+          <path d="M250 72C231 104 231 148 250 186 269 148 269 104 250 72Z" transform="rotate(315 250 250)"/>
+        </g>
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <path d="M250 108C241 128 241 156 250 180 259 156 259 128 250 108Z"/>
+          <path d="M250 108C241 128 241 156 250 180 259 156 259 128 250 108Z" transform="rotate(45 250 250)"/>
+          <path d="M250 108C241 128 241 156 250 180 259 156 259 128 250 108Z" transform="rotate(90 250 250)"/>
+          <path d="M250 108C241 128 241 156 250 180 259 156 259 128 250 108Z" transform="rotate(135 250 250)"/>
+          <path d="M250 108C241 128 241 156 250 180 259 156 259 128 250 108Z" transform="rotate(180 250 250)"/>
+          <path d="M250 108C241 128 241 156 250 180 259 156 259 128 250 108Z" transform="rotate(225 250 250)"/>
+          <path d="M250 108C241 128 241 156 250 180 259 156 259 128 250 108Z" transform="rotate(270 250 250)"/>
+          <path d="M250 108C241 128 241 156 250 180 259 156 259 128 250 108Z" transform="rotate(315 250 250)"/>
+        </g>
+        <g fill="currentColor">
+          <circle cx="250" cy="42" r="3.2"/>
+          <circle cx="250" cy="42" r="3.2" transform="rotate(45 250 250)"/>
+          <circle cx="250" cy="42" r="3.2" transform="rotate(90 250 250)"/>
+          <circle cx="250" cy="42" r="3.2" transform="rotate(135 250 250)"/>
+          <circle cx="250" cy="42" r="3.2" transform="rotate(180 250 250)"/>
+          <circle cx="250" cy="42" r="3.2" transform="rotate(225 250 250)"/>
+          <circle cx="250" cy="42" r="3.2" transform="rotate(270 250 250)"/>
+          <circle cx="250" cy="42" r="3.2" transform="rotate(315 250 250)"/>
+          <circle cx="250" cy="36" r="2" fill-opacity=".8"/>
+          <circle cx="250" cy="36" r="2" fill-opacity=".8" transform="rotate(45 250 250)"/>
+          <circle cx="250" cy="36" r="2" fill-opacity=".8" transform="rotate(90 250 250)"/>
+          <circle cx="250" cy="36" r="2" fill-opacity=".8" transform="rotate(135 250 250)"/>
+          <circle cx="250" cy="36" r="2" fill-opacity=".8" transform="rotate(180 250 250)"/>
+          <circle cx="250" cy="36" r="2" fill-opacity=".8" transform="rotate(225 250 250)"/>
+          <circle cx="250" cy="36" r="2" fill-opacity=".8" transform="rotate(270 250 250)"/>
+          <circle cx="250" cy="36" r="2" fill-opacity=".8" transform="rotate(315 250 250)"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
   <header class="nav" id="nav">
     <div class="container nav__inner">
       <a class="brand" href="#top" aria-label="Sayanee Chavda — home">
         <span class="brand__name">Sayanee <em>Chavda</em></span>
-        <span class="brand__sub">Kathak Danseuse</span>
+        <span class="brand__sub"><span class="brand__deva" lang="hi">कथक</span> · Kathak Danseuse</span>
       </a>
 
       <nav aria-label="Primary">
         <ul class="nav__links">
           <li><a href="#about">About</a></li>
           <li><a href="#art">The Art</a></li>
+          <li><a href="#parampara">Tradition</a></li>
           <li><a href="#stage">On Stage</a></li>
           <li><a href="#classes">Classes</a></li>
           <li><a href="#contact">Contact</a></li>
@@ -71,9 +154,10 @@
       <ul class="mobile-menu__links">
         <li><a href="#about"><span>01</span> About</a></li>
         <li><a href="#art"><span>02</span> The Art</a></li>
-        <li><a href="#stage"><span>03</span> On Stage</a></li>
-        <li><a href="#classes"><span>04</span> Classes</a></li>
-        <li><a href="#contact"><span>05</span> Contact</a></li>
+        <li><a href="#parampara"><span>03</span> Tradition</a></li>
+        <li><a href="#stage"><span>04</span> On Stage</a></li>
+        <li><a href="#classes"><span>05</span> Classes</a></li>
+        <li><a href="#contact"><span>06</span> Contact</a></li>
       </ul>
     </nav>
     <div class="mobile-menu__foot">
@@ -90,14 +174,21 @@
       </div>
       <div class="hero__overlay" aria-hidden="true"></div>
 
+      <div class="hero__frame" aria-hidden="true">
+        <span class="hero__corner hero__corner--tl"></span>
+        <span class="hero__corner hero__corner--tr"></span>
+        <span class="hero__corner hero__corner--bl"></span>
+        <span class="hero__corner hero__corner--br"></span>
+      </div>
+
       <div class="container hero__content">
         <p class="hero__eyebrow">
-          <span>Kathak Danseuse</span>
+          <span class="hero__deva" lang="hi">कथक</span>
           <i aria-hidden="true"></i>
-          <span>Kolkata</span>
+          <span>Kathak Danseuse · Kolkata</span>
         </p>
         <h1 id="hero-title">Where the<br><em>feet</em> speak.</h1>
-        <p class="hero__lede">Experience the timeless Indian dance of Kathak, as envisioned by renowned danseuse Sayanee Chavda — a lifetime of rhythm, expression and grace.</p>
+        <p class="hero__lede">Experience the classical Indian dance of Kathak, as envisioned by renowned danseuse Sayanee Chavda — a lifetime of rhythm, expression and grace.</p>
         <div class="hero__actions">
           <a class="btn btn--gold" href="#about">
             Discover her journey
@@ -116,7 +207,7 @@
             <textPath href="#sealPath" startOffset="0">KATHAK · KOLKATA · NRITYANGAN · KATHAK · KOLKATA ·</textPath>
           </text>
         </svg>
-        <span class="hero__seal-center">कथक</span>
+        <span class="hero__seal-center" lang="hi">कथक</span>
       </div>
 
       <div class="container hero__foot">
@@ -132,10 +223,24 @@
     <div class="marquee" aria-hidden="true">
       <div class="marquee__track">
         <div class="marquee__group">
-          <span>Nritta</span><i></i><span>Nritya</span><i></i><span>Abhinaya</span><i></i><span>Tatkar</span><i></i><span>Chakkar</span><i></i><span>Laya</span><i></i>
+          <span><b lang="hi">नृत्त</b>Nritta</span><i></i>
+          <span><b lang="hi">नृत्य</b>Nritya</span><i></i>
+          <span><b lang="hi">अभिनय</b>Abhinaya</span><i></i>
+          <span><b lang="hi">तत्कार</b>Tatkar</span><i></i>
+          <span><b lang="hi">चक्कर</b>Chakkar</span><i></i>
+          <span><b lang="hi">लय</b>Laya</span><i></i>
+          <span><b lang="hi">ताल</b>Tala</span><i></i>
+          <span><b lang="hi">ठुमरी</b>Thumri</span><i></i>
         </div>
         <div class="marquee__group">
-          <span>Nritta</span><i></i><span>Nritya</span><i></i><span>Abhinaya</span><i></i><span>Tatkar</span><i></i><span>Chakkar</span><i></i><span>Laya</span><i></i>
+          <span><b lang="hi">नृत्त</b>Nritta</span><i></i>
+          <span><b lang="hi">नृत्य</b>Nritya</span><i></i>
+          <span><b lang="hi">अभिनय</b>Abhinaya</span><i></i>
+          <span><b lang="hi">तत्कार</b>Tatkar</span><i></i>
+          <span><b lang="hi">चक्कर</b>Chakkar</span><i></i>
+          <span><b lang="hi">लय</b>Laya</span><i></i>
+          <span><b lang="hi">ताल</b>Tala</span><i></i>
+          <span><b lang="hi">ठुमरी</b>Thumri</span><i></i>
         </div>
       </div>
     </div>
@@ -144,20 +249,26 @@
     <section class="section about" id="about" aria-labelledby="about-title">
       <div class="container about__grid">
         <div class="about__visual" data-reveal>
-          <figure class="about__frame">
-            <img src="assets/portrait.jpg" width="1200" height="1175" alt="Portrait of Sayanee Chavda in Kathak costume and traditional jewellery" loading="lazy" decoding="async">
-          </figure>
+          <div class="about__arch">
+            <figure class="about__frame">
+              <img src="assets/portrait.jpg" width="1200" height="1175" alt="Portrait of Sayanee Chavda in Kathak costume and traditional jewellery" loading="lazy" decoding="async">
+            </figure>
+            <span class="about__crest" aria-hidden="true">
+              <svg viewBox="0 0 240 32"><use href="#orn-lotus"/></svg>
+            </span>
+          </div>
           <figure class="about__small">
             <img src="assets/about.jpg" width="1000" height="1000" alt="Sayanee Chavda performing Kathak with an expressive hand gesture" loading="lazy" decoding="async">
           </figure>
           <div class="about__seal" aria-hidden="true">
             <strong>2½</strong>
-            <span>Years young</span>
+            <span class="about__seal-deva" lang="hi">वर्ष</span>
+            <span class="about__seal-label">Years young</span>
           </div>
         </div>
 
         <div class="about__content" data-reveal style="--delay:.12s">
-          <p class="kicker">01 <i></i> About Sayanee</p>
+          <p class="kicker">01 <i></i> <span class="kicker__deva" lang="hi">परिचय</span> About Sayanee</p>
           <h2 class="section-title" id="about-title">A mission of <em>movement.</em></h2>
           <p class="about__lead">Sayanee Chavda began learning and practising dance at just two and a half years old. Her life has been devoted to Kathak — performing at numerous venues, winning prestigious awards and conducting workshops along the way.</p>
           <p class="about__copy">Today, she imparts her deep knowledge of dance to students who go on to perform successfully in their own right, through her teaching institute — Sayanee Chavda Kathak Nrityangan.</p>
@@ -178,10 +289,11 @@
 
     <!-- The Art -->
     <section class="section art" id="art" aria-labelledby="art-title">
-      <span class="art__watermark" aria-hidden="true">कथक</span>
+      <svg class="art__chakkar" viewBox="0 0 500 500" aria-hidden="true"><use href="#orn-chakkar"/></svg>
+      <span class="art__watermark" aria-hidden="true" lang="hi">कथक</span>
       <div class="container">
         <div class="art__head" data-reveal>
-          <p class="kicker kicker--center">02 <i></i> The Art <i></i></p>
+          <p class="kicker kicker--center">02 <i></i> <span class="kicker__deva" lang="hi">कला</span> The Art <i></i></p>
           <h2 class="section-title" id="art-title">The language of <em>Kathak.</em></h2>
           <p class="art__intro">A classical dance shaped by rhythm, storytelling and feeling — where every movement carries meaning.</p>
         </div>
@@ -217,6 +329,49 @@
             <p>A glance, a breath, a pause. The dancer draws the audience into the story, moment by moment.</p>
           </article>
         </div>
+
+        <div class="art__closing" aria-hidden="true">
+          <svg viewBox="0 0 280 50"><use href="#orn-ghungroo"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parampara / Tradition -->
+    <section class="section parampara" id="parampara" aria-labelledby="parampara-title">
+      <div class="container parampara__grid">
+        <div class="parampara__motif" data-reveal>
+          <svg class="parampara__chakkar" viewBox="0 0 500 500" aria-hidden="true"><use href="#orn-chakkar"/></svg>
+          <div class="parampara__center">
+            <span lang="hi">कथा</span>
+            <small>Katha · the story</small>
+          </div>
+        </div>
+
+        <div class="parampara__content" data-reveal style="--delay:.12s">
+          <p class="kicker">03 <i></i> <span class="kicker__deva" lang="hi">परंपरा</span> The Tradition</p>
+          <h2 class="section-title" id="parampara-title">From <em>katha</em> to Kathak.</h2>
+          <p class="parampara__lead">The word Kathak is born from <em>katha</em> — a story — and <em>kathakar</em>, a storyteller. Its roots lie in the story-telling traditions of northern India, where dance, music and drama came together to narrate the epics.</p>
+          <p class="parampara__copy">Over centuries, in temple courtyards and royal courts, it flowered into a classical art — a dialogue of rhythmic feet, circling grace and expressive gesture.</p>
+
+          <ul class="parampara__terms">
+            <li>
+              <span class="parampara__term-deva" lang="hi" aria-hidden="true">तत्कार</span>
+              <span><strong>Tatkar</strong><small>Rhythmic footwork</small></span>
+            </li>
+            <li>
+              <span class="parampara__term-deva" lang="hi" aria-hidden="true">चक्कर</span>
+              <span><strong>Chakkar</strong><small>Graceful spins</small></span>
+            </li>
+            <li>
+              <span class="parampara__term-deva" lang="hi" aria-hidden="true">भाव</span>
+              <span><strong>Bhava</strong><small>Emotion &amp; expression</small></span>
+            </li>
+            <li>
+              <span class="parampara__term-deva" lang="hi" aria-hidden="true">घुंघरू</span>
+              <span><strong>Ghungroo</strong><small>Bells that sing</small></span>
+            </li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -225,7 +380,7 @@
       <div class="container">
         <div class="gallery__head" data-reveal>
           <div>
-            <p class="kicker">03 <i></i> On Stage</p>
+            <p class="kicker">04 <i></i> <span class="kicker__deva" lang="hi">मंच</span> On Stage</p>
             <h2 class="section-title" id="stage-title">Moments in <em>motion.</em></h2>
           </div>
           <p class="gallery__note">A glimpse of Sayanee Chavda on stage — in rhythm, in expression, in full flow.</p>
@@ -278,6 +433,7 @@
     <section class="section classes" id="classes" aria-labelledby="classes-title">
       <div class="container classes__grid">
         <aside class="classes__panel" data-reveal>
+          <svg class="ornament classes__ornament" viewBox="0 0 240 32" aria-hidden="true"><use href="#orn-lotus"/></svg>
           <span class="classes__deva" lang="hi" aria-hidden="true">कथक</span>
           <p class="classes__panel-title">Sayanee Chavda<em>Kathak Nrityangan</em></p>
           <dl class="classes__meta">
@@ -298,7 +454,7 @@
         </aside>
 
         <div class="classes__content" data-reveal style="--delay:.12s">
-          <p class="kicker">04 <i></i> Learn Kathak</p>
+          <p class="kicker">05 <i></i> <span class="kicker__deva" lang="hi">शिक्षा</span> Learn Kathak</p>
           <h2 class="section-title" id="classes-title">Your first step into <em>Kathak.</em></h2>
           <p class="classes__copy">Sayanee Chavda Kathak Nrityangan welcomes anyone drawn to this beautiful classical art — girls and boys, at any age. Explore the wonderful world of Kathak, or simply discover a joyful, graceful way to stay fit.</p>
           <p class="classes__copy">Reach out to the institute to learn more about classes and how to join.</p>
@@ -328,7 +484,8 @@
     <section class="section contact" id="contact" aria-labelledby="contact-title">
       <div class="container contact__grid">
         <div class="contact__content" data-reveal>
-          <p class="kicker">05 <i></i> Get in Touch</p>
+          <svg class="ornament contact__ornament" viewBox="0 0 280 50" aria-hidden="true"><use href="#orn-ghungroo"/></svg>
+          <p class="kicker">06 <i></i> <span class="kicker__deva" lang="hi">संवाद</span> Get in Touch</p>
           <h2 class="section-title" id="contact-title">Let’s begin a <em>conversation.</em></h2>
           <p class="contact__body">For programs, performances or learning Kathak at Nrityangan, reach out directly — Sayanee would love to hear from you.</p>
 
@@ -390,11 +547,12 @@
       <div class="footer__top">
         <a class="brand" href="#top" aria-label="Sayanee Chavda — back to top">
           <span class="brand__name">Sayanee <em>Chavda</em></span>
-          <span class="brand__sub">Kathak Danseuse · Kolkata</span>
+          <span class="brand__sub"><span class="brand__deva" lang="hi">कथक</span> · Kathak Danseuse · Kolkata</span>
         </a>
         <ul class="footer__nav" aria-label="Footer">
           <li><a href="#about">About</a></li>
           <li><a href="#art">The Art</a></li>
+          <li><a href="#parampara">Tradition</a></li>
           <li><a href="#stage">On Stage</a></li>
           <li><a href="#classes">Classes</a></li>
           <li><a href="#contact">Contact</a></li>
