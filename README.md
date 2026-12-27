@@ -23,11 +23,11 @@ Then open `http://localhost:4173`. The site also opens directly from `index.html
 - **Hero** — full-bleed stage photograph inside a fine gold court frame, editorial serif headline, bilingual Devanagari eyebrow, rotating Kathak seal, and clear calls to action.
 - **Rhythm strip** — scrolling marquee pairing Devanagari terms with Roman names: नृत्त Nritta, नृत्य Nritya, अभिनय Abhinaya, तत्कार Tatkar, चक्कर Chakkar, लय Laya, ताल Tala, ठुमरी Thumri.
 - **About** — jharokha-style arched portrait with a double gold border and lotus crest, overlapping stage image, 2½-year milestone seal, and a short biography based on the original copy.
-- **The Art** — three columns for Nritta, Nritya and Abhinaya, set over a slowly turning chakkar mandala and a large कथक watermark.
-- **Parampara / Tradition** — a new section explaining the root of the word Kathak — from *katha*, a story — with a chakkar medallion around कथा and four key terms: Tatkar, Chakkar, Bhava and Ghungroo.
+- **The Art** — three columns for Nritta, Nritya and Abhinaya, set over a slowly turning chakkar mandala and a large कथक watermark. Each column carries a gold line-art emblem: ghungroo bells, a lotus and the eye of expression.
+- **Parampara / Tradition** — a new section explaining the root of the word Kathak — from *katha*, a story — with a chakkar medallion around कथा and four key terms: Tatkar, Chakkar, Bhava and Ghungroo. A hanging marigold-and-leaf toran crowns the section, and a live **teental tala wheel** traces all sixteen matras beat by beat, with sam and khali marked.
 - **On Stage** — arched triptych gallery with gold outlines, captions and a keyboard-accessible lightbox.
-- **Classes** — a dedicated section for Sayanee Chavda Kathak Nrityangan, styled like an ornamental invitation card with jaali lattice, lotus divider, gold brackets and direct call/Facebook actions.
-- **Contact** — ghungroo ornament, large phone link, Kolkata location, directions link, and social profiles.
+- **Classes** — a dedicated section for Sayanee Chavda Kathak Nrityangan, styled like an ornamental invitation card with jaali lattice, lotus divider, gold brackets and direct call/Facebook actions. A large paisley watermark sits behind the copy.
+- **Contact** — five-bell ghungroo ornament, large phone link, Kolkata location, directions link, and social profiles over a faint paisley watermark.
 - **Mobile** — dedicated mobile menu, separate poster-style hero, and responsive layouts down to 320px.
 
 ## Design direction
@@ -39,9 +39,10 @@ Then open `http://localhost:4173`. The site also opens directly from `index.html
 | Body type | Jost |
 | Devanagari display | Yatra One |
 | Devanagari text accents | Tiro Devanagari Hindi |
-| Classical motifs | Jharokha arches, jaali lattice, chakkar mandala, ghungroo, lotus, gold court frames |
+| Classical motifs | Jharokha arches, jaali lattice, chakkar mandala, marigold toran, ghungroo bells, lotus, paisley, gold court frames |
+| Infographic | Sixteen-beat teental tala wheel with pulsing matras, sam and khali |
 | Surface | Subtle paper grain on light sections, mirrored jaali on the classes card and footer |
-| Motion | Subtle scroll reveals, marquee, slow chakkar rotation, hero fade; disabled under `prefers-reduced-motion` |
+| Motion | Subtle scroll reveals, marquee, slow chakkar rotation, tala beat pulse, hero fade; disabled under `prefers-reduced-motion` |
 
 All fonts are self-hosted in `assets/fonts/`, so the page has no third-party font requests.
 

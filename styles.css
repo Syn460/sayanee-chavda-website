@@ -1046,6 +1046,22 @@ body.modal-open {
   pointer-events: none;
 }
 
+.about .container {
+  position: relative;
+  z-index: 1;
+}
+
+.about__paisley {
+  position: absolute;
+  left: -44px;
+  bottom: -36px;
+  width: clamp(200px, 23vw, 340px);
+  color: var(--gold-deep);
+  opacity: 0.15;
+  transform: rotate(-12deg);
+  pointer-events: none;
+}
+
 .about__grid {
   display: grid;
   grid-template-columns: minmax(0, 0.92fr) minmax(0, 1fr);
@@ -1359,6 +1375,23 @@ body.modal-open {
   z-index: 1;
 }
 
+.art-card > .art-card__icon {
+  position: absolute;
+  top: 50px;
+  right: 32px;
+  z-index: 1;
+  width: 84px;
+  height: 84px;
+  color: rgba(232, 201, 143, 0.78);
+  pointer-events: none;
+  transition: transform 0.6s var(--ease), color 0.4s;
+}
+
+.art-card:hover .art-card__icon {
+  color: var(--gold-2);
+  transform: rotate(-4deg) scale(1.05);
+}
+
 .art-card__num {
   position: absolute;
   top: 24px;
@@ -1451,13 +1484,34 @@ body.modal-open {
   pointer-events: none;
 }
 
+.toran {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: clamp(76px, 7vw, 94px);
+  pointer-events: none;
+}
+
 .parampara__grid {
   position: relative;
-  z-index: 1;
+  z-index: 2;
   display: grid;
-  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   gap: clamp(44px, 6vw, 96px);
   align-items: center;
+}
+
+.parampara__aside {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  width: 100%;
+  max-width: 430px;
+  margin-inline: auto;
 }
 
 .parampara__motif {
@@ -1465,7 +1519,7 @@ body.modal-open {
   display: grid;
   place-items: center;
   width: 100%;
-  max-width: 470px;
+  max-width: 100%;
   aspect-ratio: 1;
   margin-inline: auto;
 }
@@ -1513,6 +1567,117 @@ body.modal-open {
   letter-spacing: 0.22em;
   line-height: 1.4;
   text-transform: uppercase;
+}
+
+.tala {
+  display: grid;
+  grid-template-columns: 108px minmax(0, 1fr);
+  gap: 18px;
+  align-items: center;
+  width: 100%;
+  padding: 16px 20px;
+  border: 1px solid rgba(210, 164, 95, 0.45);
+  border-radius: 3px;
+  background-color: rgba(14, 10, 28, 0.96);
+  color: var(--cream);
+  box-shadow: 0 24px 46px -28px rgba(35, 15, 38, 0.55);
+}
+
+.tala__wheel {
+  display: block;
+  width: 108px;
+  height: 108px;
+  overflow: visible;
+}
+
+.tala__ring {
+  fill: none;
+  stroke: rgba(210, 164, 95, 0.55);
+  stroke-width: 1;
+}
+
+.tala__ring--thin {
+  stroke: rgba(210, 164, 95, 0.24);
+  stroke-dasharray: 1 4;
+}
+
+.tala__vibhag path {
+  fill: none;
+  stroke: var(--gold-2);
+  stroke-width: 1.4;
+  stroke-linecap: round;
+}
+
+.tala__center {
+  fill: rgba(14, 10, 28, 0.9);
+  stroke: rgba(210, 164, 95, 0.65);
+  stroke-width: 1;
+}
+
+.tala__center-text {
+  fill: var(--gold-2);
+  font-family: var(--font-yatra);
+  font-size: 17px;
+}
+
+.tala__dot {
+  fill: var(--gold);
+  opacity: 0.42;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: talaBeat 3.2s linear infinite;
+  animation-delay: calc(var(--i) * -0.2s);
+}
+
+.tala__dot--sam {
+  fill: #e35d84;
+}
+
+.tala__dot--khali {
+  fill: rgba(14, 10, 28, 0.6);
+  stroke: var(--gold-2);
+  stroke-width: 1.2;
+}
+
+.tala__deva {
+  display: block;
+  color: rgba(232, 201, 143, 0.82);
+  font-family: var(--font-yatra);
+  font-size: 1.15rem;
+  line-height: 1;
+}
+
+.tala__copy strong {
+  display: block;
+  margin: 6px 0 6px;
+  color: var(--cream);
+  font-family: var(--font-display);
+  font-size: 1.42rem;
+  font-weight: 500;
+  line-height: 1.05;
+}
+
+.tala__copy p {
+  margin: 0;
+  color: var(--muted-light);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+@keyframes talaBeat {
+  0% {
+    opacity: 1;
+    transform: scale(1.9);
+  }
+  9% {
+    opacity: 1;
+    transform: scale(1.5);
+  }
+  22%,
+  100% {
+    opacity: 0.42;
+    transform: scale(1);
+  }
 }
 
 .parampara__lead {
@@ -1891,6 +2056,17 @@ body.modal-open {
   pointer-events: none;
 }
 
+.classes__paisley {
+  position: absolute;
+  right: -90px;
+  bottom: -110px;
+  width: clamp(280px, 34vw, 480px);
+  color: var(--gold);
+  opacity: 0.12;
+  transform: rotate(-18deg);
+  pointer-events: none;
+}
+
 .classes .container {
   position: relative;
   z-index: 1;
@@ -2074,6 +2250,17 @@ body.modal-open {
   margin: 0 0 24px;
   color: var(--gold-deep);
   opacity: 0.9;
+}
+
+.contact__paisley {
+  position: absolute;
+  right: -46px;
+  bottom: -52px;
+  width: clamp(210px, 26vw, 380px);
+  color: var(--gold-deep);
+  opacity: 0.14;
+  transform: rotate(16deg);
+  pointer-events: none;
 }
 
 .contact::before {
@@ -2403,6 +2590,14 @@ body.modal-open {
     max-width: 360px;
   }
 
+  .parampara__aside {
+    max-width: 390px;
+  }
+
+  .tala {
+    max-width: 390px;
+  }
+
   .parampara__content {
     max-width: 660px;
     margin-inline: auto;
@@ -2708,6 +2903,17 @@ body.modal-open {
     padding: 32px 2px 34px;
   }
 
+  .art-card > .art-card__icon {
+    top: 38px;
+    right: 4px;
+    width: 70px;
+    height: 70px;
+  }
+
+  .art__closing {
+    margin-top: 34px;
+  }
+
   .parampara__terms {
     grid-template-columns: 1fr;
     gap: 16px;
@@ -2715,6 +2921,22 @@ body.modal-open {
 
   .parampara__motif {
     max-width: 290px;
+  }
+
+  .parampara__aside {
+    gap: 22px;
+    max-width: 340px;
+  }
+
+  .tala {
+    grid-template-columns: 88px minmax(0, 1fr);
+    gap: 14px;
+    padding: 14px 16px;
+  }
+
+  .tala__wheel {
+    width: 88px;
+    height: 88px;
   }
 
   .parampara__center small {
@@ -2733,6 +2955,31 @@ body.modal-open {
 
   .contact__phone a {
     font-size: clamp(2rem, 10vw, 2.7rem);
+  }
+}
+
+@media (max-width: 360px) {
+  .tala {
+    grid-template-columns: 72px minmax(0, 1fr);
+    gap: 12px;
+    padding: 12px 14px;
+  }
+
+  .tala__wheel {
+    width: 72px;
+    height: 72px;
+  }
+
+  .tala__deva {
+    font-size: 1rem;
+  }
+
+  .tala__copy strong {
+    font-size: 1.2rem;
+  }
+
+  .tala__copy p {
+    font-size: 11px;
   }
 }
 
@@ -2755,8 +3002,18 @@ body.modal-open {
   .hero__seal-ring,
   .hero__scroll i::after,
   .art__chakkar,
-  .parampara__chakkar {
+  .parampara__chakkar,
+  .tala__dot {
     animation: none !important;
+  }
+
+  .tala__dot {
+    opacity: 0.55;
+  }
+
+  .tala__dot--sam,
+  .tala__dot--khali {
+    opacity: 1;
   }
 
   .js [data-reveal] {
